@@ -7,7 +7,7 @@ PayProof helps small shopkeepers verify a customer's UPI payment by checking the
 - **Live prototype:** https://payproof-payment-gamma.vercel.app/
 - **Demo video:** https://drive.google.com/file/d/1At_JU50xGZolSgj0Qxn5H5WNtUk8fPaS/view?usp=drivesdk
 
-## How to try it
+## Try it yourself
 The app starts empty for every visitor, because data is stored in your own browser.
 
 1. Open **Simulate Bank Messages** and tap the **₹500 Received** sample.
